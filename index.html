@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chá de Panela | Andrielly & Rhayan</title>
+<meta name="description" content="Celebre com Andrielly & Rhayan este novo capítulo.">
+<style>
+:root{--sage:#788b78;--sage-dark:#536b59;--cream:#f7f3e9;--sand:#e9e0d0;--gold:#b59a63;--ink:#3d473e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+a{color:inherit}.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:40px 20px;background:linear-gradient(135deg,rgba(247,243,233,.94),rgba(232,235,222,.9)),radial-gradient(ellipse at top,#dce4d7,#f7f3e9)}
+.hero-inner{max-width:720px;border:1px solid var(--gold);padding:clamp(28px,7vw,70px);position:relative}.eyebrow{letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--sage-dark)}
+h1{font-size:clamp(42px,9vw,76px);font-weight:400;line-height:1.05;margin:22px 0 10px;color:var(--sage-dark)}.amp{color:var(--gold);font-style:italic}.subtitle{font-size:clamp(19px,4vw,27px);font-style:italic;color:#927d57}
+.intro{font-size:17px;line-height:1.8;max-width:520px;margin:25px auto}.btn{display:inline-block;text-decoration:none;background:var(--sage-dark);color:white;padding:14px 24px;border-radius:2px;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:8px}
+section{padding:68px 20px}.wrap{max-width:980px;margin:auto}.section-title{text-align:center;color:var(--sage-dark);font-size:34px;font-weight:400;margin:0 0 12px}.lead{text-align:center;color:#7b786d;line-height:1.7;margin:0 auto 32px;max-width:620px}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.detail{background:#fffdf8;border:1px solid var(--sand);padding:26px 16px;text-align:center}.detail b{display:block;font:11px Arial,sans-serif;letter-spacing:.16em;color:var(--gold);margin-bottom:12px}.detail span{font-size:18px;line-height:1.5}
+.alt{background:#e9ede4}.formbox{max-width:620px;margin:auto;background:#fffdf8;padding:28px;border:1px solid var(--sand)}label{display:block;font:12px Arial,sans-serif;letter-spacing:.08em;margin:15px 0 7px;color:var(--sage-dark)}input,select,textarea{width:100%;padding:13px;border:1px solid #d8d6ca;background:white;font:15px Arial,sans-serif;color:var(--ink)}button{border:0;cursor:pointer}.giftgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.gift{background:#fffdf8;border:1px solid var(--sand);padding:20px}.gift h3{font-size:19px;font-weight:400;margin:0 0 8px}.gift p{font:13px Arial,sans-serif;color:#777;margin:0 0 12px}.gift a{display:inline-block;color:var(--sage-dark);font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.note{text-align:center;font-style:italic;font-size:20px;line-height:1.7;color:var(--sage-dark);max-width:680px;margin:auto}.footer{text-align:center;padding:28px;color:#777;font:11px Arial,sans-serif;letter-spacing:.1em}
+@media(max-width:650px){.details{grid-template-columns:1fr}.detail{padding:20px}.hero-inner{padding:32px 20px}section{padding:52px 18px}}
+</style></head>
+<body>
+<header class="hero"><div class="hero-inner">
+<div class="eyebrow">Um novo capítulo começa</div>
+<h1>Andrielly <span class="amp">&</span><br>Rhayan</h1>
+<div class="subtitle">Chá de Panela</div>
+<p class="intro">Estamos preparando nosso cantinho e queremos celebrar esse momento tão especial ao lado de pessoas queridas. Sua presença fará tudo ficar ainda mais bonito.</p>
+<a class="btn" href="#confirmar">Confirmar presença</a><a class="btn" href="#presentes" style="background:transparent;color:var(--sage-dark);border:1px solid var(--sage-dark)">Ver lista de presentes</a>
+</div></header>
+<section><div class="wrap"><h2 class="section-title">Esperamos por você</h2><p class="lead">Anote os detalhes e venha compartilhar essa alegria com a gente.</p>
+<div class="details"><div class="detail"><b>DATA</b><span id="eventDate">A definir</span></div><div class="detail"><b>HORÁRIO</b><span id="eventTime">A definir</span></div><div class="detail"><b>LOCAL</b><span id="eventPlace">A definir</span></div></div></div></section>
+<section class="alt" id="confirmar"><div class="wrap"><h2 class="section-title">Confirme sua presença</h2><p class="lead">Será uma alegria saber que você estará com a gente. Preencha seus dados abaixo.</p>
+<div class="formbox"><form id="rsvp"><label>SEU NOME</label><input required name="nome" placeholder="Nome e sobrenome"><label>VOCÊ VAI?</label><select name="presenca" required><option value="">Selecione</option><option>Sim, estarei presente!</option><option>Infelizmente não poderei ir</option></select><label>QUANTIDADE DE PESSOAS</label><select name="quantidade"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><label>RECADO (OPCIONAL)</label><textarea name="recado" rows="3" placeholder="Deixe uma mensagem para os noivos"></textarea><button class="btn" type="submit">Enviar confirmação</button><p id="formMsg" style="font:12px Arial,sans-serif;line-height:1.6"></p></form></div></div></section>
+<section id="presentes"><div class="wrap"><h2 class="section-title">Lista de presentes</h2><p class="lead">Escolha com carinho um item para fazer parte do nosso novo lar. Os links de compra serão adicionados aqui.</p><div class="giftgrid" id="giftGrid"></div></div></section>
+<section class="alt"><p class="note">“Mais do que presentes, queremos compartilhar momentos, carinho e a alegria de construir um lar.”<br><br>Com carinho,<br><b>Andrielly & Rhayan</b></p></section>
+<footer class="footer">CHÁ DE PANELA • ANDRIELLY & RHAYAN</footer>
+<script>
+// PERSONALIZE AQUI quando definir os dados do evento e os links dos presentes.
+const eventInfo={date:"A definir",time:"A definir",place:"A definir",googleMaps:""};
+const rsvpFormUrl=""; // Cole aqui o link de um Google Forms para registrar confirmações online.
+const gifts=[
+{name:"Jogo de panelas",price:"",url:""},
+{name:"Air fryer",price:"",url:""},
+{name:"Jogo de pratos",price:"",url:""},
+{name:"Liquidificador",price:"",url:""},
+{name:"Jogo de copos",price:"",url:""},
+{name:"Potes herméticos",price:"",url:""}
+];
+document.getElementById("eventDate").textContent=eventInfo.date;
+document.getElementById("eventTime").textContent=eventInfo.time;
+const place=document.getElementById("eventPlace");
+if(eventInfo.googleMaps){place.innerHTML=`<a href="${eventInfo.googleMaps}" target="_blank" rel="noopener">${eventInfo.place}</a>`}else{place.textContent=eventInfo.place}
+document.getElementById("giftGrid").innerHTML=gifts.map(g=>`<article class="gift"><h3>${g.name}</h3>${g.price?`<p>${g.price}</p>`:""}${g.url?`<a href="${g.url}" target="_blank" rel="noopener">Ver produto ↗</a>`:"<p>Link do produto será adicionado</p>"}</article>`).join("");
+document.getElementById("rsvp").addEventListener("submit",e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));if(rsvpFormUrl){document.getElementById("formMsg").textContent="Adicione o formulário do Google Forms para enviar e registrar as respostas. Abra o formulário pelo botão configurado no site.";}else{document.getElementById("formMsg").textContent="Modelo de demonstração: para receber e guardar as confirmações dos convidados, conecte um Google Forms gratuito no campo rsvpFormUrl do arquivo index.html. Nenhuma resposta foi enviada ou armazenada."; }});
+</script></body></html>
